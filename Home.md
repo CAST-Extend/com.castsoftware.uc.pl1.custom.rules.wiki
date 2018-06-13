@@ -76,8 +76,10 @@ New rules will be computed.
 
 <a name="rules"></a>
 ## List of quality rules
+The list of rules is available in extension's folder DevTools, Excel workbook XLS2XML_MetricTree_PL1_700_V2.8_CUSTPL1.xlsm.    
+It is reproduced here as an image for quick access.
 
-TOBE
+![30 custom QRs](https://github.com/CAST-Extend/com.castsoftware.uc.pl1.custom.rules/blob/master/30_rules_3.0.x.png?raw=true)
 
 
 <a name="KnownIssues"></a>
