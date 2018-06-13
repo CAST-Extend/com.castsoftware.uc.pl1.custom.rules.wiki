@@ -19,11 +19,11 @@ The extension is published under GNU LGPL v3 open source license
 
 <a name="introduction"></a>
 # Introduction 
-This extension provides a set of custom quality rules for PL/1 applications.
+This extension provides a set of specific custom quality rules for PL/1 applications.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
-When your Mainframe application contains PL/1 batch programs, and specific naming conventions have been observed. 
+When your Mainframe application contains PL/1 programs, and specific naming conventions and architecture rules have been observed.     
 In other cases, this extension has no purpose should not be deployed.
 
 
@@ -72,11 +72,11 @@ DSS_HISTORY : snaspshot local computation
 
 <a name="expect"></a>
 # What results can you expect?
-New rules will be computed.
+New quality rules will be computed and integrated in the AIP Dashboards.
 
 <a name="rules"></a>
 ## List of quality rules
-The list of rules is available in extension's folder DevTools, Excel workbook XLS2XML_MetricTree_PL1_700_V2.8_CUSTPL1.xlsm.    
+The list of rules is available in extension's folder **DevTools**, Excel workbook **XLS2XML_MetricTree_PL1_700_V2.8_CUSTPL1.xlsm**.    
 It is reproduced here as an image for quick access.
 
 ![30 custom QRs](https://github.com/CAST-Extend/com.castsoftware.uc.pl1.custom.rules/blob/master/30_rules_3.0.x.png?raw=true)
