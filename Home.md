@@ -16,6 +16,7 @@ The extension is published under GNU LGPL v3 open source license
    - [List of quality rules](#rules)
 - [Known issues](#KnownIssues)
 - [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RNs)
 
 <a name="introduction"></a>
 # Introduction 
@@ -91,3 +92,11 @@ It is reproduced here as an image for quick access.
 # Limitations and potential enhancements
 
 - properties set by MAv2 : move to SDK-based extension would be a plus
+
+<a name="RNs"></a>
+## Release Notes
+
+## Version 3.0.11 Release Notes  
+* July 2018
+* Initial release, extracted from 2011 work for specific customer in Belgium        
+* Developed and tested on AIP v8.3.x 
