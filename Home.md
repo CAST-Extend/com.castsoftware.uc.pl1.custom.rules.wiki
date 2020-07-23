@@ -94,7 +94,7 @@ It is reproduced here as an image for quick access.
 - properties set by MAv2 : move to SDK-based extension would be a plus
 
 <a name="RNs"></a>
-## Release Notes
+# Release Notes
 
 ## Version 3.0.11 Release Notes  
 * July 2018
